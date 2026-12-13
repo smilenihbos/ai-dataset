@@ -14,8 +14,10 @@ Proyek: Prediksi Harga dan Kelayakan Beli Laptop Mahasiswa Kendari
 - Penyusunan README dan draf pernyataan ini.
 
 ## Cara memeriksa hasil
-[Tulis hanya yang benar-benar kamu lakukan. Contoh yang bisa dicek:
-menjalankan ulang notebook, mencocokkan angka laporan dan poster dengan keluaran kode,
-membuka setiap rujukan di halaman sumbernya.]
+Menjalankan notebook di Google Colab dan memastikan semua sel berjalan tanpa error.
+Mencocokkan angka di laporan dan poster dengan keluaran notebook.
+Mencoba aplikasi Gradio dengan beberapa masukan dan memeriksa apakah aturan yang menyala sudah sesuai.
+Membuka setiap rujukan di halaman sumbernya untuk memastikan judul, penulis, dan tahunnya benar.
+Membaca ulang laporan dan memastikan saya memahami metode serta hasilnya.
 
 Saya bertanggung jawab atas isi akhir proyek ini.

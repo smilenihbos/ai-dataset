@@ -5,7 +5,7 @@ Proyek: Prediksi Harga dan Kelayakan Beli Laptop Mahasiswa Kendari
 
 ## Alat
 - Claude (Anthropic)
-- [isi alat AI lain jika ada, atau hapus baris ini]
+- Chat GPT
 
 ## Bagian yang dibantu
 - Menyusun kerangka kode, draf teks laporan, dan penelusuran rujukan.
